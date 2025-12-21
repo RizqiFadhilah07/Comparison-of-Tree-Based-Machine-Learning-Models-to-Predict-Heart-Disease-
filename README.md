@@ -1,47 +1,27 @@
-## Project Overview
+## Background
 
-This project aims to predict the severity of Social Anxiety Disorder (SAD) using a multi-modal machine learning approach. The dataset integrates demographic, lifestyle, psychological, and physiological features to classify anxiety severity into Low, Medium, and High levels.
+Heart disease remains one of the leading causes of death worldwide. This project applies tree-based ensemble machine learning models to predict heart disease and compares hybrid approaches to identify the most effective model.
 
-## Objectives
+## Objective
 
-Classify social anxiety severity using machine learning models
+Predict the presence of heart disease using clinical and demographic data
 
-Identify key predictors such as stress level, sleep quality, and social interaction
+Compare the performance of RF + AdaBoost and RF + XGBoost models
 
-Demonstrate the potential of data-driven methods for early mental health intervention
+## Datasets
 
-## Dataset
+Source: UCI Heart Disease Dataset (via Kaggle)
 
-Source: Kaggle
+Features include age, sex, chest pain type, blood pressure, cholesterol, ECG results, and thalassemia
 
-Size: ~11,000 samples
+## Library
 
-Features:
+Pandas
 
-Demographic (age, gender, occupation)
+NumPy
 
-Lifestyle (diet, sleep, physical activity, social interaction, therapy)
-
-Physiological (heart rate, stress, cortisol, sweating)
-
-## Methodology
-
-Data cleaning & preprocessing
-
-Encoding categorical variables
-
-Feature engineering (e.g., stress–caffeine, sleep–activity balance)
-
-Outlier handling & normalization
-
-Class balancing using SMOTE
-
-Models:
-
-Random Forest
+Scikit-learn
 
 XGBoost
 
-Support Vector Classifier (SVC)
-
-Stacked Ensemble (RF + XGBoost + SVC)
+Matplotlib
